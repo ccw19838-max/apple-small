@@ -1,0 +1,8 @@
+[
+    {"emote": "eye_neutral",     "src": "eye_neutral.eaf",     "loop": true,  "fps": 5},
+    {"emote": "eye_happy",       "src": "eye_happy.eaf",       "loop": true,  "fps": 5},
+    {"emote": "eye_sad",         "src": "eye_sad.eaf",         "loop": true,  "fps": 5},
+    {"emote": "eye_angry",       "src": "eye_angry.eaf",       "loop": true,  "fps": 5},
+    {"emote": "eye_shocked",     "src": "eye_shocked.eaf",     "loop": true,  "fps": 5},
+    {"emote": "eye_sleepy",      "src": "eye_sleepy.eaf",      "loop": true,  "fps": 5}
+]

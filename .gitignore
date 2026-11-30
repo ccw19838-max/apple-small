@@ -1,0 +1,59 @@
+# ESP-IDF Build outputs
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+sdkconfig.ci
+dependencies.lock
+flasher_args.json
+
+# Temporary / generated files
+tmp/
+tmp_*
+main/assets/lang_config.h
+mmap_generate_*.h
+
+# IDE & Editor
+.vscode/
+.devcontainer/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+
+# Releases
+releases/
+
+# OS files
+.DS_Store
+.cache
+Thumbs.db
+Desktop.ini
+
+# Local imports and reference media kept alongside this checkout
+/apple/
+/111/
+/main(1)/
+/outputs(1)/
+/苹果 ui(1)/
+/*.zip
+/*.mp4
+/*.png
+/*.pdf
+/docs/png/
+/scripts/apple_emotes_backup/
+/scripts/apple_emotes/eyes/processed_eye_*.gif
+/outputs/eyes/
+
+# C/C++ tooling
+.clangd
+.clang-tidy
+.clang-format
